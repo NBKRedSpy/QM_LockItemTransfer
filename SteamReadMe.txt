@@ -86,30 +86,7 @@ Source code is available on GitHub at https://github.com/NBKRedSpy/QM_LockItemTr
 
 [h1]Change Log[/h1]
 
-[h2]1.7.0[/h2]
-[list]
-[*]MCM integration.
-[/list]
-
-[h2]1.6.3[/h2]
-[list]
-[*]Fixed M icon not being updated.  Only fixes the context menu command, not the hotkey.
-[/list]
-
-[h2]1.6.2[/h2]
-[list]
-[*]Fixed trash created from eating not being filtered.
-[/list]
-
-[h2]1.6.1[/h2]
-[list]
-[*]Moved Lock/Unlock menu item to the bottom of the list.
-[/list]
-
-[h2]1.6.0[/h2]
-[list]
-[*]Added context menu Lock/Unlock command
-[/list]
+See [url=https://github.com/NBKRedSpy/QM_LockItemTransfer/blob/master/CHANGELOG.md]CHANGELOG.md[/url]
 
 [h1]Credits[/h1]
 
